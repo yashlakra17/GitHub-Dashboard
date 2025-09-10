@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Clone Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-left">
+      <!-- Burger Icon -->
+      <button id="sidebarToggle" class="icon-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+  
+      <!-- GitHub Logo -->
+      <a href="#" class="logo">
+        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" 
+             alt="GitHub Logo">
+      </a>
+  
+      <!-- Navbar Links -->
+      <nav class="nav-links">
+        <a href="#"><i class="fas fa-chart-line" title="Overview New Things"></i> Overview</a>
+        <a href="./Repositories/index.html"><i class="fas fa-folder-open" title="Repositories"></i> Repositories</a>
+        <a href="#"><i class="fas fa-diagram-project" title="Project"></i> Projects</a>
+        <a href="#"><i class="fas fa-star" title="Star"></i> Stars</a>
+        <a href="#"><i class="fas fa-link" title="Links"></i> Links</a>
+      </nav>
+    </div>
+  
+    <!-- Center Search Bar -->
+    <div class="nav-center">
+      <input type="text" placeholder="Search repositories..." class="search-bar">
+    </div>
+  
+    <!-- Right Section -->
+    <div class="nav-right">
+      <button class="icon-btn"><i class="fas fa-bell"></i></button>
+      <button class="icon-btn" title="Create New Repositories"><i class="fas fa-plus"></i></button>
+      <button class="icon-btn"><i class="fas fa-tv"></i></button>
+  
+      <!-- Profile Image -->
+      <div class="profile-img">
+        <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="Profile">
+      </div>
+    </div>
+  </header>
+  
+
+  <!-- Layout -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <!-- Profile Section -->
+      <div class="profile-section">
+        <img src="https://via.placeholder.com/120" alt="Profile" class="profile-img">
+        <h2>Yash</h2>
+        <p>Front-end Developer | MERN Stack</p>
+        <div class="btn-group">
+          <button class="btn-primary"><i class="fas fa-user-plus"></i> Follow</button>
+          <button class="btn-secondary"><i class="fas fa-envelope"></i> Message</button>
+        </div>
+      </div>
+
+      <!-- Menu -->
+      <ul class="sidebar-menu">
+        <li><i class="fas fa-home icon"></i><span class="text">Home</span></li>
+        <li><i class="fas fa-exclamation-circle icon"></i><span class="text">Issues</span></li>
+        <li><i class="fas fa-code-branch icon"></i><span class="text">Pull Requests</span></li>
+        <li><i class="fas fa-folder-tree icon"></i><span class="text">Projects</span></li>
+        <li><i class="fas fa-comments icon"></i><span class="text">Discussions</span></li>
+        <li><i class="fas fa-laptop-code icon"></i><span class="text">Codespaces</span></li>
+        <li><i class="fas fa-robot icon"></i><span class="text">Copilot</span></li>
+      </ul>
+
+      <hr>
+
+      <ul class="sidebar-menu">
+        <li><i class="fas fa-compass icon"></i><span class="text">Explore</span></li>
+        <li><i class="fas fa-store icon"></i><span class="text">Marketplace</span></li>
+      </ul>
+    </aside>
+
+    <!-- Main Panel -->
+    <main class="main-panel">
+      <div class="grid-2">
+        <!-- Projects -->
+        <section class="projects card">
+          <h3><i class="fas fa-diagram-project"></i> Projects</h3>
+          <div class="project-card">
+            <h4>Netflix Clone</h4>
+            <p>Responsive Netflix landing page using HTML, CSS, JS.</p>
+            <button class="btn-secondary"><i class="fas fa-eye"></i> View</button>
+          </div>
+          <div class="project-card">
+            <h4>YouTube Clone</h4>
+            <p>Video dashboard with dynamic JSON data.</p>
+            <button class="btn-secondary"><i class="fas fa-eye"></i> View</button>
+          </div>
+        </section>
+    
+        <!-- Contributions -->
+        <section class="contributions card">
+          <div class="contributions-header">
+            <h3><i class="fas fa-chart-area"></i> 48 contributions in the last year</h3>
+            <div class="year-filter">
+              <span>2025</span>
+              <span>2024</span>
+              <span>2023</span>
+              <span>2022</span>
+            </div>
+          </div>
+          <div class="graph-grid"></div>
+        </section>
+      </div>
+    
+      <!-- Repositories -->
+      <section class="repositories card">
+        <h3><i class="fas fa-folder-open"></i> Created Repositories</h3>
+        <div class="repo-card">
+          <h4>portfolio-site</h4>
+          <p>Portfolio with animations & projects.</p>
+        </div>
+        <div class="repo-card">
+          <h4>restaurant-app</h4>
+          <p>Restaurant menu & reservation system.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

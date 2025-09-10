@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Repositories Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="nav-left">
+      <button id="sidebarToggle" class="icon-btn"><i class="fas fa-bars"></i></button>
+      <h2 class="logo"><i class="fab fa-github"></i><a href="../index.html"> GitHub</a></h2>
+      <nav class="nav-links">
+        <a href="#">Overview</a>
+        <a href="#" class="active">Repositories <span class="count">19</span></a>
+        <a href="#">Projects</a>
+        <a href="#">Packages</a>
+        <a href="#">Stars</a>
+      </nav>
+    </div>
+    <div class="nav-center">
+      <input type="text" placeholder="Type / to search" class="search-bar">
+    </div>
+    <div class="nav-right">
+      <button class="icon-btn"><i class="fas fa-bell"></i></button>
+      <button class="icon-btn"><i class="fas fa-plus"></i></button>
+      <button class="icon-btn"><i class="fas fa-cog"></i></button>
+      <img src="../assets/profile.jpg" alt="Profile" class="profile-icon">
+    </div>
+  </header>
+
+  <!-- Sidebar Overlay -->
+  <div class="overlay"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <button id="closeSidebar" class="close-btn"><i class="fas fa-times"></i></button>
+    <a href="#"><i class="fas fa-home"></i> Home</a>
+    <a href="#"><i class="fas fa-exclamation-circle"></i> Issues</a>
+    <a href="#"><i class="fas fa-code-branch"></i> Pull Requests</a>
+    <a href="#"><i class="fas fa-diagram-project"></i> Projects</a>
+    <a href="#"><i class="fas fa-star"></i> Stars</a>
+    <a href="#"><i class="fas fa-gear"></i> Settings</a>
+  </aside>
+
+  <!-- Layout -->
+  <div class="layout">
+    <!-- Profile Section -->
+    <aside class="profile-section">
+      <img src="../assets/profile.jpg" alt="Profile" class="big-profile">
+      <h2 class="username">yashlakra17</h2>
+      <p class="bio">Hi.. My name is Yash and I am a Front-end Developer.<br>
+        No BCA, B-Tech — Computer Science only skill.</p>
+      <button class="edit-btn"><i class="fas fa-pen"></i> Edit Profile</button>
+      <p class="follows"><b>1</b> following</p>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-panel">
+      <!-- Filters -->
+      <div class="repo-filters fixed-filters">
+        <input type="text" placeholder="Find a repository..." class="filter-search">
+        <select class="filter-btn">
+          <option>Type</option>
+          <option>All</option>
+          <option>Public</option>
+          <option>Private</option>
+          <option>Forks</option>
+          <option>Templates</option>
+        </select>
+        <select class="filter-btn">
+          <option>Language</option>
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+          <option>React</option>
+        </select>
+        <select class="filter-btn">
+          <option>Sort</option>
+          <option>Last Update</option>
+          <option>Name</option>
+          <option>Stars</option>
+        </select>
+        <button class="new-btn"><i class="fas fa-book"></i> New</button>
+      </div>
+
+      <!-- Repositories -->
+      <div class="repositories">
+        <div class="repo-card">
+          <h3><a href="#">Restaurant-Web</a> <span class="tag">Public</span></h3>
+          <p class="repo-meta"><span class="lang"><span class="color html"></span> HTML</span> • Updated 2 days ago</p>
+          <button class="star-btn"><i class="far fa-star"></i> Star</button>
+        </div>
+
+        <div class="repo-card">
+          <h3><a href="#">CyberPortfolio</a> <span class="tag">Public</span></h3>
+          <p class="repo-meta"><span class="lang"><span class="color css"></span> CSS</span> • Updated last week</p>
+          <button class="star-btn"><i class="far fa-star"></i> Star</button>
+        </div>
+
+        <div class="repo-card">
+          <h3><a href="#">Face Authentication</a> <span class="tag">Public</span></h3>
+          <p class="repo-meta">Updated on Jul 18</p>
+          <button class="star-btn"><i class="far fa-star"></i> Star</button>
+        </div>
+
+        <div class="repo-card">
+          <h3><a href="#">Netflix-Clone</a> <span class="tag">Public</span></h3>
+          <p class="repo-meta"><span class="lang"><span class="color js"></span> JS, HTML, CSS</span> • Updated on Jul 9</p>
+          <button class="star-btn"><i class="far fa-star"></i> Star</button>
+        </div>
+        <div class="repo-card">
+            <h3><a href="#">Wheather-App</a> <span class="tag">Public</span></h3>
+            <p class="repo-meta"><span class="lang"><span class="color js"></span> JS, HTML, CSS</span> • Updated on Jul 9</p>
+            <button class="star-btn"><i class="far fa-star"></i> Star</button>
+          </div>
+          <div class="repo-card">
+            <h3><a href="#">GitHub-profile-finder</a> <span class="tag">Public</span></h3>
+            <p class="repo-meta"><span class="lang"><span class="color js"></span> JS, HTML, CSS</span> • Updated on Jul 9</p>
+            <button class="star-btn"><i class="far fa-star"></i> Star</button>
+          </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // Sidebar toggle
+    const sidebar = document.querySelector(".sidebar");
+    const overlay = document.querySelector(".overlay");
+    const openBtn = document.getElementById("sidebarToggle");
+    const closeBtn = document.getElementById("closeSidebar");
+
+    openBtn.addEventListener("click", () => {
+      sidebar.classList.add("active");
+      overlay.classList.add("show");
+    });
+
+    closeBtn.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("show");
+    });
+
+    overlay.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("show");
+    });
+  </script>
+</body>
+</html>
